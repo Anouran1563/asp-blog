@@ -302,6 +302,10 @@ node_modules/
 **/*.Server/ModelManifest.xml
 _Pvt_Extensions
 
+# IDE settings files generated automatically
+*.user
+*.DotSettings.user
+
 # Paket dependency manager
 .paket/paket.exe
 paket-files/
