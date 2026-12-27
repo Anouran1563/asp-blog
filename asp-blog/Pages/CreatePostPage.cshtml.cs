@@ -36,9 +36,13 @@ namespace AspBlog.Pages
 
         public void OnGet()
         {
+            LoadTags();
+        }
+
+        private void LoadTags()
+        {
             List<Tag> tags = context.Tag.ToList();
             Tag = new SelectList(tags, "Id", "DisplayName");
-            
         }
 
         public static string Slug(string inputString, Regex UrlSlugRegex)
@@ -61,6 +65,7 @@ namespace AspBlog.Pages
                         || string.IsNullOrWhiteSpace(Content)
                         || SelectedTag == Guid.Empty)
             {
+                LoadTags();
                 return Page();
             }
 
@@ -68,6 +73,7 @@ namespace AspBlog.Pages
             if (selectedTag == null)
             {
                 ModelState.AddModelError("", "Selected tag does not exist.");
+                LoadTags();
                 return Page();
             }
 
@@ -94,7 +100,7 @@ namespace AspBlog.Pages
 
             context.SaveChanges();
 
-            return Page();
+            return RedirectToPage("/ViewPost");
         }
     }
 }

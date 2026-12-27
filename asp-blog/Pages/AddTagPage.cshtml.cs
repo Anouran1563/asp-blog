@@ -15,6 +15,8 @@ namespace AspBlog.Pages
         [BindProperty]
         [Required]
         public string? Name { get; set; }
+        [TempData]
+        public string? StatusMessage { get; set; }
         
         public void OnGet()
         {
@@ -33,7 +35,9 @@ namespace AspBlog.Pages
 
             context.Tag.Add(tag);
             context.SaveChanges();
-            return Page();
+
+            StatusMessage = "Tag added";
+            return RedirectToPage();
         }
     }
 }
