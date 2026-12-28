@@ -4,4 +4,46 @@
 }
 <h1>@ViewData["Title"]</h1>
 
-<p>Coming soon.</p>
+<div class="container py-5">
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label" for="username">Username</label>
+            <input type="text" class="form-control" id="username" autocomplete="username" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="displayName">Display Name</label>
+            <input type="text" class="form-control" id="displayName" autocomplete="nickname" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="password">Password</label>
+            <input type="password" class="form-control" id="password" autocomplete="new-password" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="confirmPassword">Confirm Password</label>
+            <input type="password" class="form-control" id="confirmPassword" autocomplete="new-password" />
+        </div>
+
+        <div class="form-check mb-3">
+            <input type="checkbox" class="form-check-input" id="showPassword" />
+            <label class="form-check-label" for="showPassword">Show Password</label>
+        </div>
+
+        <div class="mb-3">
+            <button type="submit" class="btn btn-dark">Register</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        const showPassword = document.getElementById("showPassword");
+        showPassword.addEventListener("change", () => {
+            const type = showPassword.checked ? "text" : "password";
+            document.getElementById("password").type = type;
+            document.getElementById("confirmPassword").type = type;
+        });
+    </script>
+}
