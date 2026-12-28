@@ -7,6 +7,7 @@
     <div class="row">
         @foreach (var post in Model.AllPosts)
         {
+            var textColor = !string.IsNullOrEmpty(post.Tags) ? "#306bb3" : "inherit";
             <div class="col-md-6 mb-4">
                 <div class="post-card" onclick="this.classList.toggle('is-expanded')">
                     <div class="post-header">
@@ -16,8 +17,8 @@
                     <div class="post-body">
                         @post.Content
                     </div>
-                    <div class="post-footer">
-                        @post.Tags
+                    <div class="post-footer" style="color: @textColor">
+                        #@post.Tags
                     </div>
                 </div>
             </div>
