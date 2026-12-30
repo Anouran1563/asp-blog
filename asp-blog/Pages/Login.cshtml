@@ -7,18 +7,19 @@
 
 <div class="container py-5">
     <form method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
         <div class="mb-3">
             <label class="form-label" for="username">Username</label>
-            <input type="text" class="form-control" id="username" autocomplete="username" />
+            <input type="text" class="form-control" id="username" autocomplete="username"/>
         </div>
-        
+
         <div class="mb-3">
             <label class="form-label" for="password">Password</label>
-            <input type="password" class="form-control" id="password" autocomplete="password" />
+            <input type="password" class="form-control" id="password" autocomplete="password"/>
         </div>
-        
+
         <div class="form-check mb-3">
-            <input type="checkbox" class="form-check-input" id="showPassword" />
+            <input type="checkbox" class="form-check-input" id="showPassword"/>
             <label class="form-check-label" for="showPassword">Show Password</label>
         </div>
 
