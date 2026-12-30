@@ -41,7 +41,7 @@ public class RegisterModel(UserManager<AppUser> userManager) : PageModel
         if (!result.Succeeded)
         {
             foreach (var error in result.Errors)
-                ModelState.AddModelError(nameof(Input.Password), error.Description);
+                ModelState.AddModelError(key:"", error.Description);
             
         }
         return Page();
