@@ -26,25 +26,28 @@
                         <li class="nav-item">
                             <a class="nav-link text-dark" asp-area="" asp-page="/ViewPost">Posts</a>
                         </li> @*ViewPosts btn*@
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Admin
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li>
-                                    <a class="dropdown-item"
-                                       asp-page="AddTagPage">
-                                        Add Tag
-                                    </a>
-                                </li>
-                                <li>
-                                    <a class="dropdown-item"
-                                       asp-page="CreatePostPage">
-                                        Create Post
-                                    </a>
-                                </li>
-                            </ul>
-                        </li> @*Admin dropdown*@
+                        @if (User.Identity?.IsAuthenticated == true)
+                        {
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    Admin
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li>
+                                        <a class="dropdown-item"
+                                           asp-page="AddTagPage">
+                                            Add Tag
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item"
+                                           asp-page="CreatePostPage">
+                                            Create Post
+                                        </a>
+                                    </li>
+                                </ul>
+                            </li> @*Admin dropdown*@
+                        }
 
                     </ul>
                     @if (User.Identity?.IsAuthenticated == true)
