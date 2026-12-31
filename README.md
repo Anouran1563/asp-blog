@@ -1,7 +1,7 @@
 ### AspBlog 
 Blog Web application built on ASP.NET Core 10 Razor Pages and SQL Server.  
 **Introduction**  
- AspBlog lets you create tags, write posts and read them as cards. /Index ![App Screenshot](Screenshots/Index.png)  
+ AspBlog lets you create tags, write posts and read them as cards. /Index ![App Screenshot](Screenshots/1Start.png)  
      
 /AddTagPage — Create a new tag.   
 ![App Screenshot](Screenshots/AddTag.png)
