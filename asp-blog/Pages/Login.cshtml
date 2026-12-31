@@ -1,0 +1,40 @@
+﻿@page
+@model LoginModel
+@{
+    ViewData["Title"] = "Login";
+}
+<h1>@ViewData["Title"]</h1>
+
+<div class="container py-5">
+    <form method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+        <div class="mb-3">
+            <label class="form-label" for="username">Username</label>
+            <input type="text" class="form-control" id="username" asp-for="Input.Username" autocomplete="username"/>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label" for="password">Password</label>
+            <input type="password" class="form-control" id="password" asp-for="Input.Password" autocomplete="password"/>
+        </div>
+
+        <div class="form-check mb-3">
+            <input type="checkbox" class="form-check-input" id="showPassword"/>
+            <label class="form-check-label" for="showPassword">Show Password</label>
+        </div>
+
+        <div class="mb-3">
+            <button type="submit" class="btn btn-dark">Login</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    <script>
+        const showPassword = document.getElementById("showPassword");
+        showPassword.addEventListener("change", () => {
+            const type = showPassword.checked ? "text" : "password";
+            document.getElementById("password").type = type;
+        });
+    </script>
+}
