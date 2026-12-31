@@ -1,7 +1,7 @@
 ### AspBlog 
 Blog Web application built on ASP.NET Core 10 Razor Pages and SQL Server.  
 **Introduction**  
- AspBlog lets you create tags, write posts and read them as cards. /Index ![App Screenshot](Screenshots/CreatePost.png)  
+ AspBlog lets you create tags, write posts and read them as cards. /Index ![App Screenshot](Screenshots/Index.png)  
      
 /AddTagPage — Create a new tag.   
 ![App Screenshot](Screenshots/AddTag.png)
@@ -36,11 +36,12 @@ Blog Web application built on ASP.NET Core 10 Razor Pages and SQL Server.
 ```
 **Important to know**\
 • Replace `<user>` and `<password>` with your credentials.\
-• There is no authentication yet. Anyone who can reach the app on localhost can create tags and posts and see hidden posts, so run it only locally or on a trusted network.\
+• There is no authorization yet. Anyone who can reach the app on localhost can create tags and posts and see hidden posts, so run it only locally or on a trusted network.\
 • Created posts cannot be edited or deleted, so double-check details before submitting. ![App Screenshot](Screenshots/Privacy.png)
+• Authentication is now successfully applied in branch authentication with a Logout still in development, so delete cookies after leaving.
 **Planned**\
 • Update and deleting posts\
-• Add admin and guest authentication (showing only visible posts to guests)\
+• Add admin and guest authorization (showing only visible posts to guests)\
 • Filter Posts by Author or Tags.\
 • Tags management
 
