@@ -38,7 +38,8 @@ Blog Web application built on ASP.NET Core 10 Razor Pages and SQL Server.
 • Replace `<user>` and `<password>` with your credentials.\
 • There is no authorization yet. Anyone who can reach the app on localhost can create tags and posts and see hidden posts, so run it only locally or on a trusted network.\
 • Created posts cannot be edited or deleted, so double-check details before submitting. ![App Screenshot](Screenshots/Privacy.png)
-• Authentication is now successfully applied in branch authentication with a Logout still in development, so delete cookies after leaving.
+• Authentication is now successfully applied in branch authentication, but logout before leaving as the browser doesn't automatically clear cookies.\
+ \
 **Planned**\
 • Update and deleting posts\
 • Add admin and guest authorization (showing only visible posts to guests)\
