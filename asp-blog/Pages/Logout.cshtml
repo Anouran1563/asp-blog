@@ -1,19 +1,11 @@
 @page
 @model AspBlog.Pages.Logout
-
 @{
-    Layout = null;
+    ViewData["Title"] = "Logout";
 }
+<h1>@ViewData["Title"]</h1>
 
-<!DOCTYPE html>
-
-<html>
-<head>
-    <title></title>
-</head>
-<body>
-<div>
-    
-</div>
-</body>
-</html>
+<p>Do you want to log out?</p>
+<form method="post">
+    <button type="submit" class="btn btn-dark">Logout</button>
+</form>
