@@ -29,3 +29,49 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+/* Login and Register pages */
+.auth-container {
+  max-width: 380px;
+}
+
+.auth-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.auth-container .form-label {
+  font-size: .8125rem;
+  font-weight: 600;
+}
+
+.auth-container .form-control,
+.auth-container .btn-dark {
+  height: 44px;
+  border-radius: 8px;
+}
+
+.auth-input {
+  position: relative;
+}
+
+.auth-input .form-control {
+  padding-right: 2.75rem;
+}
+
+.btn-eye {
+  position: absolute;
+  top: 50%;
+  right: .65rem;
+  transform: translateY(-50%);
+  display: flex;
+  padding: .25rem;
+  background: none;
+  border: none;
+  color: #6b7280;
+}
+
+.auth-switch {
+  color: #212529;
+  font-weight: 700;
+}
