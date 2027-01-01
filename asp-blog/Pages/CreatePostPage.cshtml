@@ -1,56 +1,48 @@
 ﻿@page
 @model AspBlog.Pages.CreatePostPageModel
 @{
+    ViewData["Title"] = "Create Post";
 }
 
-
-<div class="bg-secondary bg-opacity-10 py-2">
-    <div class="container">
-        <h1>Create New Post - Admin</h1>
+<div class="post-form-card mx-auto my-5">
+    <div class="post-form-header">
+        <h1 class="h4 mb-0">Create New Post</h1>
+        <span class="admin-badge">Admin</span>
     </div>
-</div>
 
-<div class="container py-5">
     <form method="post">
         <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
         <div class="mb-3">
-            <label class="form-label">Title</label>
-            <input type="text" class="form-control" id="title" asp-for="Title" />
+            <label class="form-label" for="title">Title</label>
+            <input type="text" class="form-control" id="title" asp-for="Title" placeholder="Enter post title" />
             <span asp-validation-for="Title" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label class="form-label">Author</label>
-            <input type="text" class="form-control" id="author" asp-for="Author" />
+            <label class="form-label" for="author">Author</label>
+            <input type="text" class="form-control" id="author" asp-for="Author" placeholder="Enter author name" />
             <span asp-validation-for="Author" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label class="form-label">Content</label>
-            <textarea class="form-control" id="content" asp-for="Content" rows="6"></textarea>
+            <label class="form-label" for="content">Content</label>
+            <textarea class="form-control" id="content" asp-for="Content" rows="6" placeholder="Write your post content..."></textarea>
             <span asp-validation-for="Content" class="text-danger"></span>
         </div>
 
         <div class="mb-3">
-            <label class="form-label">Tags</label>
-            <select class="form-select" asp-for="SelectedTag" asp-items="Model.Tag">
+            <label class="form-label" for="tag">Tag</label>
+            <select class="form-select" id="tag" asp-for="SelectedTag" asp-items="Model.Tag">
                 <option value="">Select a tag</option>
             </select>
             <span asp-validation-for="SelectedTag" class="text-danger"></span>
         </div>
 
-        <div class="mb-3">
-            <label class="form-label">Visible</label>
-            <select class="form-select" asp-for="Visible">
-                <option value="true">Yes</option>
-                <option value="false">No</option>
-            </select>
-            <span asp-validation-for="Visible" class="text-danger"></span>
-        </div>
+        @* Every new post is visible *@
+        <input type="hidden" name="Visible" value="true" />
 
-        <div class="mb-3">
-            <button type="submit" class="btn btn-dark">Submit</button>
-        </div>
+        <button type="submit" class="btn btn-dark px-4 mt-2">Submit</button>
     </form>
 </div>
 

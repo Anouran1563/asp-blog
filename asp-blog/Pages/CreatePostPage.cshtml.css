@@ -1,0 +1,29 @@
+.post-form-card {
+    max-width: 600px;
+    padding: 2.25rem 2.5rem;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .04);
+}
+
+.post-form-header {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin-bottom: 1.75rem;
+    padding-bottom: 1.25rem;
+    border-bottom: 1px solid #f1f3f5;
+}
+
+.admin-badge {
+    padding: .2rem .65rem;
+    font-size: .75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .04em;
+    color: #495057;
+    background-color: #f1f3f5;
+    border: 1px solid #dee2e6;
+    border-radius: 999px;
+}
